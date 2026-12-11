@@ -1,0 +1,16 @@
+{
+  "name": "openbesttime",
+  "version": "1.0.0",
+  "description": "OpenBestTime: Find your best posting time from your own post data. In simple words: paste past post hours and engagement; it finds when YOUR audience responds. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "best time to post instagram",
+    "posting time analyzer"
+  ]
+}
